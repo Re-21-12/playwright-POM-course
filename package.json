@@ -1,0 +1,21 @@
+{
+  "name": "proyecto_liga_pruebas",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test-i": "npx playwright codegen http://localhost:4200/",
+    "startp": "npx playwright codegen --channel=msedge --save-storage=auth.json http://localhost:4200/",
+    "start": "npx playwright test",
+    "debug": "npx playwright test --debug",
+    "startbrowser": "npx playwright test --headed --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2"
+  }
+}
